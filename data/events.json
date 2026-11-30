@@ -3314,7 +3314,22 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WQ3lGQ0Q4aEVxNjJtNjJUbi1hbnBva0U3aVV2YmNIQmJMNzJwVFZDVnM0c3lLR0lSNmkxNmZQSzJpeDBoV2QxQkhxb3Y5aXEwV0JpTGVR?oc=5",
       "source": "news",
       "foundAt": "2026-11-29T09:39:51Z"
+    },
+    {
+      "id": "b43551094c37",
+      "title": "2026 Seventeen 生日咖啡廳 | Yongsan 16816",
+      "member": null,
+      "region": "TW",
+      "status": "candidate",
+      "eventStart": null,
+      "eventEnd": null,
+      "signupStart": null,
+      "signupEnd": null,
+      "location": null,
+      "sourceUrl": "https://dukplace.com/tw/place/events/detail/16816",
+      "source": "web",
+      "foundAt": "2026-11-30T10:49:42Z"
     }
   ],
-  "updatedAt": "2026-11-29T09:43:17Z"
+  "updatedAt": "2026-11-30T10:53:06Z"
 }
