@@ -3389,7 +3389,37 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CWFA5ZEFNR3dYR2w0V0tibTRYeFVUMjI4ak8yVERMT3lndUczS1dNX2FYR2cwcVUyU2xhOWxBZ1lEZHJLZld1U3NEdWk5ei16ZmtPaEZwSWRZaENIdThfcHVaaXFQd2h5Zi0tWTBpZ1o?oc=5",
       "source": "news",
       "foundAt": "2026-12-05T09:58:41Z"
+    },
+    {
+      "id": "840b60faee0c",
+      "title": "Lumen ∞ (Day 4236) 2026 Joshua Birthday Cafe Event in Taichung",
+      "member": "joshua",
+      "region": "TW",
+      "status": "confirmed",
+      "eventStart": "2026-12-25",
+      "eventEnd": "2026-12-27",
+      "signupStart": null,
+      "signupEnd": null,
+      "location": "臺中市 · ハッピー快樂製菓所-抓周/性別派對/生咖應援/手工餅乾",
+      "sourceUrl": "https://www.stellar-zone.com/event/joshua-2026-12-RRICn7",
+      "source": "stellar",
+      "foundAt": "2026-12-06T09:40:46Z"
+    },
+    {
+      "id": "dc58d35512fe",
+      "title": "Dimple Café 酒窩咖啡館 | 想為喜歡的偶像辦一場生日咖啡廳嗎? 有抓周、聚會、講座、記者會、品牌活動的包場需求嗎? 酒窩咖啡館與你 ...",
+      "member": null,
+      "region": "TW",
+      "status": "candidate",
+      "eventStart": null,
+      "eventEnd": null,
+      "signupStart": null,
+      "signupEnd": null,
+      "location": null,
+      "sourceUrl": "https://www.instagram.com/p/DgVS1u4oz3_/",
+      "source": "instagram",
+      "foundAt": "2026-12-06T09:41:01Z"
     }
   ],
-  "updatedAt": "2026-12-05T10:03:05Z"
+  "updatedAt": "2026-12-06T09:45:25Z"
 }
