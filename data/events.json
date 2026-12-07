@@ -3419,7 +3419,22 @@
       "sourceUrl": "https://www.instagram.com/p/DgVS1u4oz3_/",
       "source": "instagram",
       "foundAt": "2026-12-06T09:41:01Z"
+    },
+    {
+      "id": "0656a70b0356",
+      "title": "2026 JOSHUA Birthday Cafe in Taipei・少年の夢",
+      "member": "joshua",
+      "region": "TW",
+      "status": "confirmed",
+      "eventStart": "2026-12-25",
+      "eventEnd": "2026-12-27",
+      "signupStart": null,
+      "signupEnd": null,
+      "location": "臺北市 · n a r i ｜展覽・活動空間租借",
+      "sourceUrl": "https://www.stellar-zone.com/event/joshua-2026-12-BhkHJk",
+      "source": "stellar",
+      "foundAt": "2026-12-07T10:46:31Z"
     }
   ],
-  "updatedAt": "2026-12-06T09:45:25Z"
+  "updatedAt": "2026-12-07T10:50:17Z"
 }
