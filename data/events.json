@@ -3464,7 +3464,22 @@
       "sourceUrl": "https://global.topstarnews.net/zh-tw/articleView.html?idxno=16246143",
       "source": "web",
       "foundAt": "2026-12-10T16:10:35Z"
+    },
+    {
+      "id": "f8ebacf21369",
+      "title": "MIDNIGHT BLOOM",
+      "member": "joshua",
+      "region": "TW",
+      "status": "confirmed",
+      "eventStart": "2026-12-26",
+      "eventEnd": "2026-12-30",
+      "signupStart": null,
+      "signupEnd": null,
+      "location": "高雄市 · 桑桑SUN SUN",
+      "sourceUrl": "https://www.stellar-zone.com/event/joshua-2026-12-7nowg4",
+      "source": "stellar",
+      "foundAt": "2026-12-11T17:23:15Z"
     }
   ],
-  "updatedAt": "2026-12-10T16:14:02Z"
+  "updatedAt": "2026-12-11T17:27:02Z"
 }
