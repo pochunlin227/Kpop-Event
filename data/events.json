@@ -3494,7 +3494,52 @@
       "sourceUrl": "https://www.instagram.com/p/Dgy2GNzAN9I/",
       "source": "instagram",
       "foundAt": "2026-12-13T15:16:12Z"
+    },
+    {
+      "id": "20320ebedc77",
+      "title": "2027 ꜱᴇᴜɴɢᴋᴡᴀɴ ʙɪʀᴛʜᴅᴀʏ ᴄᴀꜰᴇ ɪɴ ᴛᴀɪᴘᴇɪ \"ᴛᴇɴᴅᴇʀ ꜱᴇʀᴇɴᴀᴅᴇ \"",
+      "member": "seungkwan",
+      "region": "TW",
+      "status": "confirmed",
+      "eventStart": "2027-01-15",
+      "eventEnd": "2027-01-17",
+      "signupStart": null,
+      "signupEnd": null,
+      "location": "臺北市 · 獺獺啡Bar",
+      "sourceUrl": "https://www.stellar-zone.com/event/seungkwan-2027-01-EPC5mZ",
+      "source": "stellar",
+      "foundAt": "2026-12-14T16:37:29Z"
+    },
+    {
+      "id": "dbcdac3e8708",
+      "title": "RELEASE! BOO’S MAGIC",
+      "member": "seungkwan",
+      "region": "TW",
+      "status": "confirmed",
+      "eventStart": "2027-01-16",
+      "eventEnd": "2027-01-17",
+      "signupStart": null,
+      "signupEnd": null,
+      "location": "臺北市 · Little Donkey Cafe 小驢館(應援/生咖/場租/不定時休假，請看",
+      "sourceUrl": "https://www.stellar-zone.com/event/seungkwan-2027-01-zYnYwO",
+      "source": "stellar",
+      "foundAt": "2026-12-14T16:37:29Z"
+    },
+    {
+      "id": "53c160a0a1bc",
+      "title": "BOOVOLUTION 生日應援咖啡廳活動",
+      "member": "seungkwan",
+      "region": "TW",
+      "status": "confirmed",
+      "eventStart": "2027-01-22",
+      "eventEnd": "2027-01-24",
+      "signupStart": null,
+      "signupEnd": null,
+      "location": "臺北市 · M5 Coffee 介丘咖啡 - 台北光復門市",
+      "sourceUrl": "https://www.stellar-zone.com/event/seungkwan-2027-01-ax4vga",
+      "source": "stellar",
+      "foundAt": "2026-12-14T16:37:29Z"
     }
   ],
-  "updatedAt": "2026-12-13T15:19:37Z"
+  "updatedAt": "2026-12-14T16:41:00Z"
 }
