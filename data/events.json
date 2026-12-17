@@ -3554,7 +3554,37 @@
       "sourceUrl": "https://kpoptrips.com/zh-tw/guides/birthday-cafe/",
       "source": "web",
       "foundAt": "2026-12-15T20:59:58Z"
+    },
+    {
+      "id": "c4e94079c4a3",
+      "title": "Boo's Heaven Cloud 夫勝寛 生日應援咖啡廳",
+      "member": "seungkwan",
+      "region": "TW",
+      "status": "confirmed",
+      "eventStart": "2027-01-15",
+      "eventEnd": "2027-01-17",
+      "signupStart": null,
+      "signupEnd": null,
+      "location": "臺南市 · BlankTime_留白時間咖啡",
+      "sourceUrl": "https://www.stellar-zone.com/event/seungkwan-2027-01-pFSrU6",
+      "source": "stellar",
+      "foundAt": "2026-12-17T07:55:50Z"
+    },
+    {
+      "id": "79ab58cb4036",
+      "title": "成員自製 酒杯套組 燒酒杯 S.coups 啤酒杯 含小卡 歷程 全新",
+      "member": "scoups",
+      "region": "TW",
+      "status": "candidate",
+      "eventStart": null,
+      "eventEnd": null,
+      "signupStart": null,
+      "signupEnd": null,
+      "location": null,
+      "sourceUrl": "https://koca.shop/en/products/2188194",
+      "source": "web",
+      "foundAt": "2026-12-17T07:56:05Z"
     }
   ],
-  "updatedAt": "2026-12-16T13:03:42Z"
+  "updatedAt": "2026-12-17T07:59:22Z"
 }
