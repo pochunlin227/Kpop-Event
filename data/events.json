@@ -3584,7 +3584,22 @@
       "sourceUrl": "https://koca.shop/en/products/2188194",
       "source": "web",
       "foundAt": "2026-12-17T07:56:05Z"
+    },
+    {
+      "id": "2100bce79acc",
+      "title": "HAPPY JOSHUA DAY 知秀生日應援台南",
+      "member": "joshua",
+      "region": "TW",
+      "status": "confirmed",
+      "eventStart": "2026-12-17",
+      "eventEnd": "2026-12-31",
+      "signupStart": null,
+      "signupEnd": null,
+      "location": "臺南市 · 一點點甜點",
+      "sourceUrl": "https://www.stellar-zone.com/event/joshua-2026-12-JUfMig",
+      "source": "stellar",
+      "foundAt": "2026-12-18T07:32:41Z"
     }
   ],
-  "updatedAt": "2026-12-17T07:59:22Z"
+  "updatedAt": "2026-12-18T07:36:22Z"
 }
