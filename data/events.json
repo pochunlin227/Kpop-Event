@@ -3599,7 +3599,22 @@
       "sourceUrl": "https://www.stellar-zone.com/event/joshua-2026-12-JUfMig",
       "source": "stellar",
       "foundAt": "2026-12-18T07:32:41Z"
+    },
+    {
+      "id": "4668b12d6c91",
+      "title": "夫勝寛の橘子小Boo",
+      "member": "seungkwan",
+      "region": "TW",
+      "status": "confirmed",
+      "eventStart": "2027-01-15",
+      "eventEnd": "2027-01-18",
+      "signupStart": null,
+      "signupEnd": null,
+      "location": "臺北市 · KAJIMA CAFE 가지마 카페 咖機馬 應援咖啡廳 / 生咖 / 手機租借",
+      "sourceUrl": "https://www.stellar-zone.com/event/seungkwan-2027-01-uVtVqG",
+      "source": "stellar",
+      "foundAt": "2026-12-20T07:23:51Z"
     }
   ],
-  "updatedAt": "2026-12-19T07:18:31Z"
+  "updatedAt": "2026-12-20T07:27:26Z"
 }
