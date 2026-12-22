@@ -3614,7 +3614,37 @@
       "sourceUrl": "https://www.stellar-zone.com/event/seungkwan-2027-01-uVtVqG",
       "source": "stellar",
       "foundAt": "2026-12-20T07:23:51Z"
+    },
+    {
+      "id": "5e091aff92b4",
+      "title": "應援咖啡廳(生咖)是什麼?杯套應援的由來、流程與費用構成 - 老喬報®",
+      "member": null,
+      "region": "TW",
+      "status": "candidate",
+      "eventStart": null,
+      "eventEnd": null,
+      "signupStart": null,
+      "signupEnd": null,
+      "location": null,
+      "sourceUrl": "https://joelin.cc/p/9659",
+      "source": "web",
+      "foundAt": "2026-12-22T08:14:25Z"
+    },
+    {
+      "id": "66449c8b3f28",
+      "title": "首尔生日咖啡厅(生咖)怎么找?参加方式、杯套特典与交通 | kpoptrips",
+      "member": null,
+      "region": "TW",
+      "status": "candidate",
+      "eventStart": null,
+      "eventEnd": null,
+      "signupStart": null,
+      "signupEnd": null,
+      "location": null,
+      "sourceUrl": "https://kpoptrips.com/zh-cn/guides/birthday-cafe/",
+      "source": "web",
+      "foundAt": "2026-12-22T08:14:25Z"
     }
   ],
-  "updatedAt": "2026-12-21T08:11:36Z"
+  "updatedAt": "2026-12-22T08:17:41Z"
 }
