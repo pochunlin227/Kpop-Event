@@ -3659,7 +3659,22 @@
       "sourceUrl": "https://www.stellar-zone.com/event/joshua-2026-12-XXsIXL",
       "source": "stellar",
       "foundAt": "2026-12-24T08:03:09Z"
+    },
+    {
+      "id": "d2dfad9090ef",
+      "title": "2026 Seventeen、Jun、Hoshi、Wonwoo、Woozi 生日咖啡廳 | Sangsu 20540",
+      "member": "jun",
+      "region": "TW",
+      "status": "candidate",
+      "eventStart": null,
+      "eventEnd": null,
+      "signupStart": null,
+      "signupEnd": null,
+      "location": null,
+      "sourceUrl": "https://dukplace.com/tw/place/events/detail/20540",
+      "source": "web",
+      "foundAt": "2026-12-27T07:59:15Z"
     }
   ],
-  "updatedAt": "2026-12-26T08:02:16Z"
+  "updatedAt": "2026-12-27T08:02:40Z"
 }
